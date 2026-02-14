@@ -12,10 +12,14 @@ const Footer = ({ onQuoteClick }) => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12">
           {/* Brand Column */}
           <div className="md:col-span-2 space-y-6">
-            <div className="flex items-center space-x-2">
+            <div className="flex items-center space-x-3 group">
               <div className="relative">
-                <Zap className="w-10 h-10 text-[#39ff14]" fill="#39ff14" />
-                <div className="absolute inset-0 blur-lg bg-[#39ff14] opacity-50"></div>
+                <img 
+                  src="/lazorback-logo.png" 
+                  alt="Lazorback Customs Logo" 
+                  className="w-14 h-14 object-contain transition-transform duration-300 group-hover:scale-110 group-hover:rotate-6"
+                />
+                <div className="absolute inset-0 blur-xl bg-[#39ff14] opacity-40 group-hover:opacity-60 transition-opacity"></div>
               </div>
               <span className="text-2xl font-bold text-white tracking-wider">
                 LAZORBACK <span className="text-[#39ff14]">CUSTOMS</span>
