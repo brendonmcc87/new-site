@@ -118,38 +118,38 @@ export const lazorbackMerch = [
 export const galleryImages = [
   {
     id: 1,
-    image: "https://images.unsplash.com/photo-1533673614069-40678174ded4",
-    title: "Wood Pattern Engraving",
-    category: "Laser Art"
+    image: "/products/instagram_grid_1.jpg",
+    title: "Laser Engraving Showcase",
+    category: "Laser Art & Embroidery"
   },
   {
     id: 2,
-    image: "https://images.unsplash.com/photo-1634798307034-b3b6935e4a91",
-    title: "Custom Heart Design",
+    image: "/products/instagram_grid_3.jpg",
+    title: "Custom Designs Collection",
     category: "Laser Art"
   },
   {
     id: 3,
-    image: "https://images.unsplash.com/photo-1603789766884-aef036cd3b5a",
-    title: "Tribal Wall Art",
-    category: "Laser Art"
+    image: "/products/instagram_grid_4.jpg",
+    title: "Wood Art & Embroidery",
+    category: "Mixed Media"
   },
   {
     id: 4,
-    image: "https://images.unsplash.com/photo-1603789798149-08161fab410f",
-    title: "Framed Wood Work",
+    image: "/products/instagram_grid_5.jpg",
+    title: "Featured Projects",
     category: "Laser Art"
   },
   {
     id: 5,
-    image: "https://images.unsplash.com/photo-1603789767328-9a5d041bbd27",
-    title: "Relief Carving",
-    category: "Laser Art"
+    image: "/products/instagram_grid_2.jpg",
+    title: "Recent Work",
+    category: "All Services"
   },
   {
     id: 6,
     image: "https://images.unsplash.com/photo-1618914729549-2c9afb0558df?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MDV8MHwxfHNlYXJjaHwyfHxjdXN0b20lMjBlbWJyb2lkZXJlZCUyMGhhdHxlbnwwfHx8fDE3NzEwNjgxMDN8MA&ixlib=rb-4.1.0&q=85",
-    title: "Embroidered Cap",
+    title: "Custom Embroidered Caps",
     category: "Embroidery"
   }
 ];
