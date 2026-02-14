@@ -71,7 +71,11 @@ const LazorbackMerch = () => {
                 
                 {/* Lazorback Logo Overlay */}
                 <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <Zap className="w-20 h-20 text-[#39ff14]" fill="#39ff14" strokeWidth={1} />
+                  <img 
+                    src="/lazorback-logo.png" 
+                    alt="Lazorback Logo" 
+                    className="w-24 h-24 object-contain"
+                  />
                 </div>
               </div>
 
