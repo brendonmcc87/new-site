@@ -32,15 +32,15 @@ const Footer = ({ onQuoteClick }) => {
             <div className="space-y-3">
               <div className="flex items-center gap-3 text-gray-400 hover:text-[#39ff14] transition-colors">
                 <Mail className="w-5 h-5" />
-                <a href="mailto:info@lazorbackcustoms.com">info@lazorbackcustoms.com</a>
+                <a href="mailto:brendonmcc87@gmail.com">brendonmcc87@gmail.com</a>
               </div>
               <div className="flex items-center gap-3 text-gray-400 hover:text-[#39ff14] transition-colors">
                 <Phone className="w-5 h-5" />
-                <a href="tel:+15551234567">(555) 123-4567</a>
+                <a href="tel:+18704803903">(870) 480-3903</a>
               </div>
               <div className="flex items-center gap-3 text-gray-400">
                 <MapPin className="w-5 h-5" />
-                <span>Your City, State 12345</span>
+                <span>Text for orders: (870) 480-3903</span>
               </div>
             </div>
           </div>
