@@ -40,14 +40,18 @@ Build a homepage for Lazorback Customs - a company specializing in:
 ### ✅ Completed - Initial Frontend MVP
 **Date**: December 2025
 
+**Latest Update**: Integrated official Lazorback mascot logo throughout the website
+
 **Components Created**:
 1. **Header** (`/app/frontend/src/components/Header.jsx`)
-   - Sticky navigation with neon green logo
+   - Sticky navigation with official Lazorback mascot logo
+   - Logo hover effects with neon glow
    - Smooth scroll navigation
    - Mobile hamburger menu
    - CTA button for quote requests
 
 2. **Hero Section** (`/app/frontend/src/components/Hero.jsx`)
+   - **Featured mascot logo** with animated pulse effect
    - Bold headline with neon text effect
    - Industrial workshop background image
    - Animated grid pattern overlay
