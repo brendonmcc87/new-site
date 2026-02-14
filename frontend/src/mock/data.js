@@ -118,38 +118,56 @@ export const lazorbackMerch = [
 export const galleryImages = [
   {
     id: 1,
-    image: "/products/instagram_grid_1.jpg",
-    title: "Laser Engraving Showcase",
-    category: "Laser Art & Embroidery"
+    image: "/products/grid_6.jpg",
+    title: "Wood Art Masterpieces",
+    category: "Laser Art"
   },
   {
     id: 2,
-    image: "/products/instagram_grid_3.jpg",
-    title: "Custom Designs Collection",
-    category: "Laser Art"
+    image: "/products/grid_7.jpg",
+    title: "Custom Embroidery Showcase",
+    category: "Embroidery"
   },
   {
     id: 3,
-    image: "/products/instagram_grid_4.jpg",
-    title: "Wood Art & Embroidery",
-    category: "Mixed Media"
+    image: "/products/grid_8.jpg",
+    title: "Embroidered Hats Collection",
+    category: "Embroidery"
   },
   {
     id: 4,
-    image: "/products/instagram_grid_5.jpg",
-    title: "Featured Projects",
-    category: "Laser Art"
-  },
-  {
-    id: 5,
-    image: "/products/instagram_grid_2.jpg",
-    title: "Recent Work",
+    image: "/products/grid_9.jpg",
+    title: "Featured Designs",
     category: "All Services"
   },
   {
+    id: 5,
+    image: "/products/instagram_grid_3.jpg",
+    title: "Laser Art Portfolio",
+    category: "Laser Art"
+  },
+  {
     id: 6,
-    image: "https://images.unsplash.com/photo-1618914729549-2c9afb0558df?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MDV8MHwxfHNlYXJjaHwyfHxjdXN0b20lMjBlbWJyb2lkZXJlZCUyMGhhdHxlbnwwfHx8fDE3NzEwNjgxMDN8MA&ixlib=rb-4.1.0&q=85",
-    title: "Custom Embroidered Caps",
+    image: "/products/instagram_grid_4.jpg",
+    title: "Custom Projects",
+    category: "Mixed Media"
+  },
+  {
+    id: 7,
+    image: "/products/instagram_grid_5.jpg",
+    title: "Signature Work",
+    category: "Laser Art"
+  },
+  {
+    id: 8,
+    image: "/products/instagram_grid_1.jpg",
+    title: "Recent Projects",
+    category: "All Services"
+  },
+  {
+    id: 9,
+    image: "/products/grid_10.jpg",
+    title: "Product Lineup",
     category: "Embroidery"
   }
 ];
