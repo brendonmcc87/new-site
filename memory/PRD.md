@@ -100,12 +100,21 @@ Build a homepage for Lazorback Customs - a company specializing in:
    - Responsive design
 
 9. **Footer** (`/app/frontend/src/components/Footer.jsx`)
+   - **Official Lazorback mascot logo** with hover animation
    - Brand info and contact details
    - Quick links navigation
    - Services list
    - CTA section for quote requests
    - Social media links
    - Copyright info
+
+**Brand Assets**:
+- **Official Mascot Logo** saved at `/app/frontend/public/lazorback-logo.png`
+- Fierce razorback/boar design with lightning bolts
+- "LESS TACK MORE LASER" tagline
+- Integrated throughout: header, hero, merch section, footer
+- Neon green glow effects on hover
+- Animated pulse and rotation effects
 
 **Styling & Design**:
 - Custom CSS with neon text effects
