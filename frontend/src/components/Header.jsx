@@ -31,10 +31,14 @@ const Header = ({ onQuoteClick }) => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
-          <div className="flex items-center space-x-2 cursor-pointer" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
+          <div className="flex items-center space-x-3 cursor-pointer group" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
             <div className="relative">
-              <Zap className="w-8 h-8 text-[#39ff14]" fill="#39ff14" />
-              <div className="absolute inset-0 blur-md bg-[#39ff14] opacity-50"></div>
+              <img 
+                src="/lazorback-logo.png" 
+                alt="Lazorback Customs Logo" 
+                className="w-12 h-12 object-contain transition-transform duration-300 group-hover:scale-110"
+              />
+              <div className="absolute inset-0 blur-lg bg-[#39ff14] opacity-30 group-hover:opacity-50 transition-opacity"></div>
             </div>
             <span className="text-xl font-bold text-white tracking-wider">
               LAZORBACK <span className="text-[#39ff14]">CUSTOMS</span>
