@@ -1,5 +1,5 @@
 import React from 'react';
-import { Zap, ShoppingCart } from 'lucide-react';
+import { ShoppingCart } from 'lucide-react';
 import { Card, CardContent } from './ui/card';
 import { Badge } from './ui/badge';
 import { Button } from './ui/button';
