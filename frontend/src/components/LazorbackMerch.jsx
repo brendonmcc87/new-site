@@ -24,12 +24,26 @@ const LazorbackMerch = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
         <div className="text-center mb-16 space-y-4">
-          <div className="flex items-center justify-center gap-2 mb-4">
-            <Zap className="w-8 h-8 text-[#39ff14]" fill="#39ff14" />
+          <div className="flex items-center justify-center gap-3 mb-4">
+            <div className="relative group">
+              <img 
+                src="/lazorback-logo.png" 
+                alt="Lazorback Logo" 
+                className="w-16 h-16 object-contain transition-transform duration-300 group-hover:rotate-12"
+              />
+              <div className="absolute inset-0 blur-xl bg-[#39ff14] opacity-40"></div>
+            </div>
             <Badge className="bg-[#39ff14] text-black font-bold text-sm px-4 py-1">
               OFFICIAL MERCH
             </Badge>
-            <Zap className="w-8 h-8 text-[#39ff14]" fill="#39ff14" />
+            <div className="relative group">
+              <img 
+                src="/lazorback-logo.png" 
+                alt="Lazorback Logo" 
+                className="w-16 h-16 object-contain transition-transform duration-300 group-hover:-rotate-12"
+              />
+              <div className="absolute inset-0 blur-xl bg-[#39ff14] opacity-40"></div>
+            </div>
           </div>
           <h2 className="text-4xl sm:text-5xl font-black text-white">
             LAZORBACK <span className="text-[#39ff14] neon-text">BRAND</span>
