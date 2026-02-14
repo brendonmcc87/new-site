@@ -2,6 +2,7 @@ import { useState } from "react";
 import "@/App.css";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
+import PromoBanner from "@/components/PromoBanner";
 import Services from "@/components/Services";
 import FeaturedProducts from "@/components/FeaturedProducts";
 import ReadyMadeApparel from "@/components/ReadyMadeApparel";
@@ -22,6 +23,7 @@ function App() {
     <div className="App bg-black min-h-screen">
       <Header onQuoteClick={handleQuoteClick} />
       <Hero onQuoteClick={handleQuoteClick} />
+      <PromoBanner onQuoteClick={handleQuoteClick} />
       <Services />
       <FeaturedProducts onQuoteClick={handleQuoteClick} />
       <ReadyMadeApparel />
