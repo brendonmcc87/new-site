@@ -27,6 +27,18 @@ const Hero = ({ onQuoteClick }) => {
       {/* Content */}
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 text-center">
         <div className="space-y-8 animate-fade-in">
+          {/* Logo Badge */}
+          <div className="flex justify-center mb-8">
+            <div className="relative group">
+              <img 
+                src="/lazorback-logo.png" 
+                alt="Lazorback Customs" 
+                className="w-32 h-32 object-contain animate-pulse-slow"
+              />
+              <div className="absolute inset-0 blur-2xl bg-[#39ff14] opacity-40 group-hover:opacity-60 transition-opacity"></div>
+            </div>
+          </div>
+
           {/* Badge */}
           <div className="inline-flex items-center gap-2 px-4 py-2 bg-[#39ff14]/10 border border-[#39ff14]/30 rounded-full backdrop-blur-sm">
             <div className="w-2 h-2 bg-[#39ff14] rounded-full animate-pulse"></div>
