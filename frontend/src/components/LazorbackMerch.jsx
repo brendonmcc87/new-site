@@ -105,7 +105,14 @@ const LazorbackMerch = () => {
 
         {/* Brand Statement */}
         <div className="text-center mt-16 p-8 bg-neutral-900/30 border border-[#39ff14]/20 rounded-lg backdrop-blur-sm max-w-3xl mx-auto">
-          <Zap className="w-12 h-12 text-[#39ff14] mx-auto mb-4" fill="#39ff14" />
+          <div className="relative inline-block mb-4">
+            <img 
+              src="/lazorback-logo.png" 
+              alt="Lazorback Logo" 
+              className="w-20 h-20 object-contain mx-auto"
+            />
+            <div className="absolute inset-0 blur-2xl bg-[#39ff14] opacity-50"></div>
+          </div>
           <p className="text-gray-300 text-lg">
             Every piece of Lazorback merchandise represents our commitment to{' '}
             <span className="text-[#39ff14] font-bold">quality craftsmanship</span> and{' '}
