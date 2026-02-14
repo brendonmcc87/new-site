@@ -78,10 +78,13 @@ Build a homepage for Lazorback Customs - a company specializing in:
    - 4-item grid with hover effects
 
 6. **Lazorback Brand Merch** (`/app/frontend/src/components/LazorbackMerch.jsx`)
+   - **Dual mascot logos** flanking the section header
    - Official branded merchandise section
    - 3-column layout with premium styling
+   - **Mascot logo overlay** on product hover
    - Buy now functionality (mock)
-   - Brand statement section
+   - Brand statement section with featured mascot
+   - Rotating logo hover effects
 
 7. **Gallery** (`/app/frontend/src/components/Gallery.jsx`)
    - 6-image grid showcasing laser art and embroidery
